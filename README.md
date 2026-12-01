@@ -52,3 +52,4 @@ aws ec2 deregister-image --image-id ami-07e0f9d13f915d320 && aws ec2 delete-snap
 
 - https://gitlab.com/sailinnthu/packer-demo
 - https://developer.hashicorp.com/packer/integrations/hashicorp/amazon/latest/components/builder/ebs
+- https://github.com/nicholasjackson/fake-service/releases
