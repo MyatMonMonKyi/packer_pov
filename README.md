@@ -7,9 +7,9 @@
 
 ### Keys Takeaway
 
-- Creating multiple AMIs using same fake-service repo
-- Adding user-data
-- Updating AMIs 
+- Create multiple AMIs using same fake-service repo
+- Add user-data
+- Update Created AMIs 
 
 ### Commands
 
