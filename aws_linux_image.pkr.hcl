@@ -5,6 +5,7 @@ locals {
       listen_addr   = "0.0.0.0:9090"
       message       =  "HelloCloudBank | Retail Banking | Customer Profile Instance"
       //upstream_urls =  "http://<alb IP or instance ip of statement ec2>:9091"
+      upstream_urls = "http://xxxx:9091"
     }
     account = {
       prefix        = "account"
