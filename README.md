@@ -37,17 +37,22 @@ aws ec2 deregister-image --image-id ami-07e0f9d13f915d320 && aws ec2 delete-snap
 -----------------------------------------------
 |               DescribeImages                |
 +---------------------------------------------+
-|  ami-02dc68a85db759486                      |
-|  mk-ubuntu-ami-statement-1796134837         |
-|  snap-0cf6788f8ad266e57                     |
 |  ami-0bffe786f01326704                      |
 |  mk-ubuntu-ami-account-1796135751           |
 |  snap-06b268682e17a59be                     |
 |  ami-02f240a731dcb6fa3                      |
 |  mk-ubuntu-ami-customer_profile-1796134837  |
 |  snap-0f7110d4add6e3f2c                     |
+|  ami-06505181e2f6ab2ba                      |
+|  mk-ubuntu-ami-account-1796138285           |
+|  snap-090af5e0e8bf0f19e                     |
+|  ami-02dc68a85db759486                      |
+|  mk-ubuntu-ami-statement-1796134837         |
+|  snap-0cf6788f8ad266e57                     |
 ```
+- Clean Up AMI & Snapshot
 
+![alt text](image-3.png)
 ### Reference
 
 - https://gitlab.com/sailinnthu/packer-demo
